@@ -4,7 +4,7 @@
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum Style {
     /// From the opener to the end of the line.
-    Line(&'static str),
+    Line( &'static str ),
     /// From the opener to the closer, on one line.
     Block( &'static str,&'static str ),
 }
