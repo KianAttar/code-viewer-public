@@ -6,7 +6,7 @@ pub enum Style {
     /// From the opener to the end of the line.
     Line(&'static str),
     /// From the opener to the closer, on one line.
-    Block(&'static str, &'static str),
+    Block( &'static str,&'static str ),
 }
 
 /// One row of the table: a style, and the files that use it.
