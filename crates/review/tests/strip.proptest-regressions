@@ -1,0 +1,8 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc a7427c60562f92498f764b8cf9575c3f99c25aa067ab05d0bcccec22672aa497 # shrinks to plan = Plan { name_index: 0, crlf: false, final_newline: false, bom: false, orig: ["// a"], inserts: [(0, (false, ["// @@answers"]))] }
+cc 4dbe2c83b4072ce7783546e465723b44d7f3d47a0b3dfe7ec708d5f2b189bcf3 # shrinks to plan = Plan { name_index: 0, crlf: false, final_newline: false, bom: false, orig: [], inserts: [(0, (true, ["// @@answers 0 changed: ", "// a"]))] }
