@@ -9,12 +9,12 @@ const BOM: &str = "\u{feff}";
 
 /// One file name for each style, and a few more of each kind of name.
 fn names() -> Vec<&'static str> {
-    let mut out = Vec::new();
-    for e in TABLE {
-        out.push(e.extensions[0]);
-        out.push(e.extensions[e.extensions.len() - 1]);
-    }
-    out
+  let mut out=Vec::new();
+        for e in TABLE {
+    out.push( e.extensions[0] );
+            out.push(e.extensions[e.extensions.len() - 1]);
+  }
+      out
 }
 
 fn name_of(i: usize) -> String {
